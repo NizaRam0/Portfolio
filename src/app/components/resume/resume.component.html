@@ -1,7 +1,7 @@
 <section class="section" id="resume">
   <div class="container">
     <span class="eyebrow" appReveal>documents</span>
-    <h2 class="resume__title" appReveal [revealDelay]="60">CV &amp; cover letter</h2>
+    <h2 class="resume__title" appReveal [revealDelay]="60">CV &amp; About Me</h2>
 
     <div class="docs">
       <article class="doc" appReveal>
@@ -12,7 +12,7 @@
             <path d="M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
           </svg>
         </div>
-        <h3 class="doc__name">Curriculum Vitae</h3>
+        <h3 class="doc__name">CV</h3>
         <p class="doc__desc">
           Education, experience, and project details — updated August 2026.
         </p>
@@ -22,11 +22,20 @@
       </article>
 
       <article class="doc" appReveal [revealDelay]="120">
+        <div class="doc__icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <path d="M6 2h9l5 5v15a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M14 2v6h6" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </div>
+                <h3 class="doc__name">More about me</h3>
+
         <p class="doc__desc">
-          Cover letter 
+          about me
         </p>
         <a class="doc__btn" href="assets/nizar-ramadan-cover-letter-template.pdf" download>
-          Download template <span class="doc__btn-arrow">&darr;</span>
+          Download <span class="doc__btn-arrow">&darr;</span>
         </a>
       </article>
     </div>

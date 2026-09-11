@@ -25,7 +25,7 @@ interface SkillGroup {
 export class SkillsComponent implements OnInit, AfterViewInit, OnDestroy {
   groups: SkillGroup[] = [
     { label: 'frontend', items: ['Angular', 'Vue', 'Next.js', 'HTML', 'CSS'] },
-    { label: 'mobile', items: ['Flutter', 'Riverpod', 'Hive', 'Clean Architecture'] },
+    { label: 'mobile', items: ['Flutter', 'Riverpod', 'Provider', 'Hive', 'Clean Architecture'] },
     { label: 'backend', items: ['Laravel', 'Node.js', 'Express', 'REST APIs'] },
     { label: 'data', items: ['MySQL', 'SQL Server', 'SQLite'] },
     { label: 'languages', items: ['JavaScript', 'PHP', 'C#', 'Java', 'C++', 'Dart', 'SQL'] },

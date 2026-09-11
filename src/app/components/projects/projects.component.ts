@@ -34,6 +34,19 @@ export class ProjectsComponent {
     },
     {
       status: 'shipped',
+      name: 'ForgeFit',
+      problem: 'Most lifters guess at progression instead of tracking it.',
+      points: [
+        'Cross-platform Flutter client over a Laravel REST API with Sanctum token auth',
+        'Server-side OpenAI layer generates plans, overload suggestions, and history-aware coaching chat',
+        'AI output constrained by JSON-only prompting, an exercise allow-list, and a client-side fallback generator',
+        'Sessions modelled end to end \u2014 templates to per-set weight and reps \u2014 for exercise-level progress charts'
+      ],
+      stack: ['flutter', 'provider', 'laravel', 'mysql', 'openai'],
+      repo: 'https://github.com/NizaRam0'
+    },
+    {
+      status: 'shipped',
       name: 'Prompty',
       problem: 'Turning a reference image into a usable, reusable prompt.',
       points: [
